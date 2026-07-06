@@ -1,0 +1,780 @@
+new intr
+
+
+my name is ammar vaghmar
+i am living in malaad	
+i have completed bca from hngu university
+i am linux system engeeniring with 4.9 years exprince in IT fields
+Now i am working in route mobile
+
+i have strong background in linux operating system in depth knowledge of linux distrubution file system packagmanagmet command line operation
+
+i have skill installition,configratuion , maintanence and troubleshooting,including User Account Management and Access Permissions,logical volume managment ,cron sheduled task,clustering and highavalibility,Patching and Vulnerability point and backup ,configure and security system, Manage and maintain software packages
+i am exited about the oppertunity to bring my expertise and dedication.
+ new intr
+
+
+my name is ammar vaghmar
+i am living in malaad	
+i have completed bca from hngu university
+i am linux system engeeniring with 4.9 years exprince in IT fields
+Now i am 
+ &
+ 
+in my current company  role, I managed a production server environment, where I regularly scheduled and managed software patches using cron tasks. I also configured a clustering solution to ensure high availability for critical services. When dealing with system security, I ensured that all user accounts followed best practices for permissions, and I proactively ran vulnerability scans and applied patches to close any security gaps."
+
+&
+my name is ammar vaghmar
+i am living in malaad	
+i have completed bca from hngu university
+i am linux system engeeniring with 4.9 years exprince in IT fields
+Now i am working in route mobile
+i have strong background in linux operating system in depth knowledge of linux distrubution file system packagmanagmet command line operation
+Currently, I am working as a Linux System Administrator. My responsibilities include installation, configuration, maintenance, and troubleshooting of Linux servers.
+Installing and configuring Linux servers (RHEL, CentOS, Ubuntu, Fedora).
+Managing user accounts, groups, and permissions.
+Monitoring server health, CPU, memory, disk, and network utilization.
+Performing OS patching, package updates, and security hardening.
+Troubleshooting server, application, and network-related issues.
+Managing storage using LVM, filesystems, and disk management.
+Taking and verifying backups and supporting disaster recovery activities.
+Working on server migrations, upgrades, and performance tuning.
+Creating shell scripts to automate routine administrative tasks.
+Supporting VMware virtual machines and basic cloud infrastructure.
+Following security policies, handling VAPT findings, and maintaining system compliance.
+
+I have strong knowledge of Linux operating systems, including different Linux distributions, file systems, package management, and command-line tools. My skills include installing, configuring, maintaining, and troubleshooting Linux systems. I am experienced in managing user accounts and permissions, logical volume management, scheduling tasks with cron, clustering and high availability, patching and fixing vulnerabilities, backup, security, and managing software packages.
+cloud trail,cloud watch & Aws config.
+
+
+My name is Ammar Vaghmar. I have completed my BCA from HNGU University and have around 4.9 years of experience as a Linux System Administrator. Currently, I am working at Route Mobile.
+
+I have strong hands-on experience in Linux server administration, including RHEL, CentOS, Ubuntu, user management, LVM, patching, monitoring, troubleshooting, security hardening, backups, and shell scripting. I also have experience with VMware and basic cloud technologies.
+
+Recently, I have been focusing on automation and container platforms such as Ansible, Kubernetes, OpenShift, and GitLab. I am looking for opportunities where I can apply my Linux expertise while expanding my skills in modern DevOps technologies.
+
+
+=======
+
+Good morning/afternoon.
+
+My name is Ammar Vaghmar. I have completed my Bachelor of Computer Applications (BCA) from HNGU University.
+
+I have around 4.9 years of experience in the IT industry, primarily as a Linux System Administrator. Currently, I am working with Route Mobile as a Linux System Administrator.
+
+My expertise is in Linux administration, including Red Hat Enterprise Linux (RHEL), CentOS, Ubuntu, and Fedora. I have strong hands-on experience in Linux operating systems, filesystem management, package management, command-line operations, user and permission management, LVM, storage administration, and performance tuning.
+
+In my current role, I am responsible for installing, configuring, maintaining, and troubleshooting Linux servers. I perform OS patching, security hardening, server monitoring, backup management, disaster recovery support, and server migrations. I also work on shell scripting to automate routine administrative tasks.
+
+Additionally, I have experience with VMware virtualization, basic cloud infrastructure, networking concepts, and handling security compliance requirements including VAPT remediation.
+
+Currently, I am enhancing my skills in Ansible, Kubernetes, OpenShift, GitLab, and automation technologies to move toward DevOps and Platform Engineering roles.
+
+I am looking for an opportunity where I can utilize my Linux expertise, learn new technologies, and contribute to the organization's growth.
+
+Thank you.
+
+usermanagment account,file permission,logiclal volume managment,file system,monitoring system perfomance,patching perfomance,security hardling,cron schedule task,security perfomance.
+
+
+
+securing a linux server
+
+
+
+Disable unused service....
+configure iptables/firewalled 
+Enforce SSH security(disable root login use SSH keys)
+Enable SElinux/
+patch regulary
+use fail2ban for brute force protection....
+
+
+
+boot process\
+
+
+The BIOS loads the bootloader (like grub),which loads the kernel, The kernel initilizes hardware, mounts the roots filesystem, and start 'init' or 'systemd' , loading and setting the default runlevel to target.
+
+The BIOS runs first and loads GRUB2. GRUB2 loads the Linux kernel and initramfs. The kernel initializes hardware, mounts the root filesystem, and starts systemd, which sets the default target and brings up all services.
+
+
+
+
+XFS vs EXT4! This is a very common question when it comes to Linux filesystems and if you’re looking for the difference between XFS and EXT4, here is a quick summary:
+
+1. XFS is optimized for large file transfers and parallel I/O operations, while ext4 is optimized for general-purpose use with a focus on security.
+
+2. XFS supports larger file sizes and volumes, while ext4 supports advanced file and directory-level permissions.
+
+3. XFS uses a more advanced journaling system and is better suited for environments that deal with a large number of small files.
+
+4. XFS filesystem is better for multiple read/write threads, while ext4 is better for single read/write thread.
+
+5. XFS is not as widely supported as ext4, and may not be compatible with all operating systems.
+
+
+EXT4 and XFS are both Linux filesystems but optimized for different use cases.
+EXT4 is a general-purpose filesystem, widely supported, with strong file and directory permissions — good for single-threaded workloads.
+XFS, on the other hand, is optimized for large files, parallel I/O, and high-performance environments with multiple read/write threads. It also supports larger files and volumes, but isn’t as universally supported as EXT4.”
+
+
+============PATCHING PROCESS========
+
+1.check server patch availability.
+2.snapshot of server.
+2.will confirm DB team,Application team and Client
+3.Raise ticket for down time
+4.Collect the server pre-patch details and Document them
+5...
+6.once the got schedule down time 
+7. patching apply: yum update -y
+8. Reboot
+9. Post-patch check details
+10. will monitor server health status.
+11.verify service status of application team and database team notify client and concern team  
+
+
+=========OR===============
+
+Backup ====
+Check patch availability – I first check if there are updates available for the server.
+Coordinate with teams – I confirm with the DB team, application team, and the client before proceeding.
+Raise downtime ticket – I create a ticket to get approval for scheduled downtime.
+Collect pre-patch details – I document server details before patching.
+Check applications – I verify what applications are running on the server.
+Schedule downtime – Once approved, I confirm the downtime window.
+Apply patch – I run yum update -y to apply updates.
+Reboot server – I restart the server if required.
+Post-patch checks – I verify server details after patching.
+Monitor server health – I monitor performance and health to ensure stability.
+Verify services – I confirm all services are running, notify the client, and inform concerned teams.
+
+
+------------APACHE TOMCAT CONFIGGURATION STEPS--------
+
+
+Install java package before inst-allation tomcat--------yum install java-11-openjdk-devel -y
+check versionn of JAVA-------------java -version
+create group Tomcat Create USER Tomcat-----groupadd tomcat
+Create user tomcat--------------useradd -g tomcat -d /opt/tomcat -s /bin/false tomcat
+Download the tomcat Package------  wget https://downloads.apache.tomcat <version>
+Create Directory------------mkdir /opt/tomcat
+Extrack the tomcat package------tar -xcvf  apache-tomcat <version> tar.gz -C /opt/tomcat
+set the ownership permission-------chown -R tomcat:tomcat /opt/tomcat
+give execute permission to tomcat scripts------chmod -x /opt/tomcat/bin*.sh
+                                         --------ll
+                                         --------  vi /etc/apache2/apache2.conf
+
+create a Tomcat service file Reload the systemd daemon--------------systemctl daemon reload
+start the Tomcat service enable the Tomcat service-------------------systemctl start tomcat
+Check the tomcat service status ------------------------------------systemctl status tomcat
+open port 8080-------------------------------------------------------firewalled-cmd --zone=public --permant --add-port=8080/tcp
+reload port service--------------------------------------------------firewall-cmd --reload
+ip r l
+
+go to browser:   ----------------------------------http://<server IP>:8080
+
+
+Access Tomcat
+
+ 
+ 
+ 
+ Unable to get IP Address Approach / Solution : in rhel9
+ 
+ Check Network Interface Status - ip a
+ Restart Network Services-- systemctl restart NetworkManager
+ Check DHCP Status:--- systemctl status network
+ Verify Network Configuration:-- ifdown ens33 && sudo ifup ens33
+ Check Firewall and SELinux:
+ Check nmcli for NetworkManager
+ Check DHCP Logs:
+ Review System Logs:
+ 
+ 
+
+ 
+ 
+ 
+ 
+ what ia apache
+ what is virtulization
+ How can we configure an Ec2 instance?
+ what is AMI
+ How to do disk partitioning in ubuntu
+ what is rsyslog
+ what is SSH-tunnel?
+ how to expend VG
+ what are logical & extended partitions?
+ what is runlevel & types
+ how to check logs?
+ how to archive file
+ how to assign ip address manually
+ how to assign static ip address ta a syatem
+ what  is Zombi process?
+ what is KVM?
+ what is hypervisor?
+ how to create network bridge?
+ diffrence between iptables and firewalls?
+ whai is ISCSI?
+ what is nfsnobody?
+ what is SSHFS?
+ what is kerberos?
+ diffrence between ps -aux and top command
+ how to check CPU details?
+ explain step to reduse XFS and EXT file systems.
+ significare of resolve.conf files
+ what is DNS and how resolve DNS types of DNS
+ Diffrence between Nginx & HTTPs
+ how generate SSH_keys
+ what is virtual hosting ? How configurenVirtual hosting?
+ Explain ifconfig command
+ what is MAC address? can we change physical address
+ what is SWAP
+ what is exact memory free in system
+ what is cache memory
+ how to redirect output
+ what is pipe
+ 
+ 
+ 
+ 
+ 
+ Explain the architecture of VMware vSphere?
+ what are the key components of VMwaer vCenter server?
+ Describe the process of creating a virtual machine in VMware
+ How do message resource allocation in VMware?
+ what is VMware ESXI and what role does it play in virtualization
+ Explain the concept of snapshots in VMware
+ How can migrate a virtual machine from one host to another in VMware
+ what is VMware DRS and how does it work?
+ Describe the diffrence between VMware Workstation and VMware fusion.
+ what are the benefits of using VMware vSAN?
+ How do you configure networking for a virtual machine in VMware
+ what is the purpose of VMware tools and how do you install it?
+ Explain the concept of vMotion and its requirements.
+ how do troubleshout a virtual machine that is not powering on?
+ how would implements a backup solution for virtual machines in VMware?
+ What is the role of VMware NSX in network virtulization
+ Describe the process of upgrading VM ware Vsphere?
+ How do monitor perfomance metrics for virtual machines in VMware?
+ Explain the concept of resources pools in VMware.
+ how do configure High Availability (HA) for virtual machine in VMware?
+ 
+ 
+ 
+ 
+  vi ~/.ssh/authorized_keys
+cat ~/.ssh/
+id_rsa           id_rsa.pub       known_hosts      known_hosts.old  
+root@RML-M9NXCV16F25938C:/home/ammar.vaghmar# cat ~/.ssh/id_rsa.pub 
+
+
+
+https://www.w3schools.com/git/default.asp?remote=github
+
+
+docker service update --env-add CATALINA_OPTS="-Xms2g -Xmx3g  bulksms-plugin3
+
+
+    SSH (Secure Shell): Provides a secure, encrypted connection for remote management and file transfer. SSH uses public-key cryptography for authentication.
+    Telnet: An older protocol that provides unencrypted text-based communication. Due to its lack of security, Telnet is largely obsolete and replaced by SSH for secure communication.
+    
+    
+    
+    
+    
+    
+    “scp is used for simple, secure file transfers over SSH — it copies the whole file each time.
+rsync is more efficient — it only transfers the changes, supports resuming, compression, and syncing directories.
+
+
+
+
+
+
+
+
+https://www.hipeople.io/interview-questions/linux-troubleshooting-interview-questions#:~:text=Sample%20Answer:%22To%20troubleshoot%20an,identify%20processes%20consuming%20excessive%20resources.
+
+
+
+Steps to Upgrade RHEL 8 to RHEL 9 via Leapp
+Note: Take a full backup or snapshot of your system before performing a major upgrade
+
+Current Redhat and Kernel Version using command cat /etc/redhat-release
+2. Register and .Subscribe the System
+3.Install Leapp Utility using command dnf install leapp-apgrade
+
+4. Run Pre-upgrade Checks using leapp preupgrade.
+
+Make sure your RHEL 8 version is supported (like 8.8 or 8.10). Check version:
+
+after update service using yum update
+
+check kernel version using uname -r
+
+Firewall Configuration AllowZoneDrifting is unsupported
+
+6. Start the Upgrade
+
+7. Reboot the System
+
+
+To upgrade RHEL 8 to RHEL 9, I will first ensure the system is fully updated and backed up. Then I register it with Red Hat, install the Leapp utility, and run a pre-upgrade check using leapp preupgrade. After fixing any reported issues (like disabling AllowZoneDrifting in FirewallD), I will start the upgrade using leapp upgrade and reboot the system. Once it reboots, I verify the OS and kernel version to confirm the system is now on RHEL 9.
+
+
+
+
+
+
+https://www.ambitionbox.com/interviews/infosys-interview-questions/linux-administrator
+
+Diffrent between process and Thread
+
+“A process is an independent program with its own memory, while a thread is a lightweight unit within a process that shares memory and executes tasks concurrently.”
+
+
+What is a Zombie Process?
+
+A zombie process is a process that has finished execution but still has an entry in the process table.
+
+
+How DNS Works (Simple Flow)...
+we type a domain (e.g., google.com)
+System checks DNS server..
+DNS returns IP address...
+System connects to that IP...
+
+
+
+
+
+
+[root@rmlin-vmtruecallerapp1 ammar.vaghmar]# lsblk
+NAME        MAJ:MIN RM  SIZE RO TYPE MOUNTPOINT
+sdb           8:16   0   60G  0 disk 
+└─sdb1        8:17   0   60G  0 part 
+  └─ol-srv  252:2    0   59G  0 lvm  /srv
+sr0          11:0    1 1024M  0 rom  
+sda           8:0    0   20G  0 disk 
+├─sda2        8:2    0   19G  0 part 
+│ ├─ol-swap 252:1    0    2G  0 lvm  [SWAP]
+│ └─ol-root 252:0    0   17G  0 lvm  /
+└─sda1        8:1    0    1G  0 part /boot
+[root@rmlin-vmtruecallerapp1 ammar.vaghmar]# 
+
+[root@rmlin-vmtruecallerapp1 ammar.vaghmar]# df -h
+Filesystem           Size  Used Avail Use% Mounted on
+devtmpfs             1.4G     0  1.4G   0% /dev
+tmpfs                1.4G     0  1.4G   0% /dev/shm
+tmpfs                1.4G   50M  1.3G   4% /run
+tmpfs                1.4G     0  1.4G   0% /sys/fs/cgroup
+/dev/mapper/ol-root   17G   15G  2.3G  87% /
+/dev/sda1           1014M  329M  686M  33% /boot
+/dev/mapper/ol-srv    58G  2.4G   53G   5% /srv
+tmpfs                270M     0  270M   0% /run/user/1000
+overlay               17G   15G  2.3G  87% /var/lib/docker/overlay2/b4da2c8b4095e17194949f63445f3dc87ae86f8d0474f3d502868a46ceb858da/merged
+overlay               17G   15G  2.3G  87% /var/lib/docker/overlay2/c06e213a111d1316fc7ec5a2c34e236dd96abedd66b39fb71a2c65eaf5fc7140/merged
+overlay               17G   15G  2.3G  87% /var/lib/docker/overlay2/f408f018a929312d0456a06f85709e1f01172d389a4ddbe2c0a0828d83a9832e/merged
+tmpfs                270M     0  270M   0% /run/user/1002
+[root@rmlin-vmtruecallerapp1 ammar.vaghmar]# 
+
+how pods communication
+
+Pods communicate with each other using their Pod IP address. Every Pod gets a unique IP inside the cluster.
+
+how service expose application
+
+A Service provides a stable IP address and DNS name for Pods.
+
+how dns work inside the cluster
+
+DNS (Domain Name System) in Kubernetes allows Pods to communicate using Service names instead of IP addresses.
+
+
+
+how ingress route traffic
+
+Ingress is a Kubernetes resource that manages external HTTP/HTTPS access by routing incoming requests to the appropriate Service using an Ingress Controller.
+
+how network policies control access                                                                                                         
+
+
+
+A NetworkPolicy is a Kubernetes resource that controls which Pods can communicate with other Pods. It acts like a firewall inside the Kubernetes cluster.
+
+
+
+kubernetes concept
+
+cluster & nodes
+pods
+deployment & controllers
+service
+ingress
+namespaces
+configmaps & Secrets
+storage (PV & PVC)
+Networking
+Resources Managment
+Health check
+RBAC
+Rolling update
+observalibility
+
+
+
+
+
+
+
+
+ConfigMap → Config
+Secret    → Secure data
+Deployment → Run app
+Volume     → Storage
+Service    → Access app
+Deploy application web console and using github
+Deploying Application-CLI
+project and user
+Demo project and user
+login -u system:admin
+Deploying config vs kubernetes Deployment
+Demo-Deployment config/Deployment
+
+
+
+
+
+why need to net bonding
+are congigure net bonding?
+
+
+
+server stuck in emergency mode after reeboot.what will you do?
+
+"If a server boots into Emergency Mode after a reboot, I first log in to the emergency shell and read the error message. I check journalctl -xb for boot failures, inspect /etc/fstab for incorrect UUIDs or mount entries, verify disks with lsblk and blkid, and test the configuration using mount -a. If I suspect filesystem corruption, I run fsck. I also check disk space with df -h, verify LVM volumes if used, and rebuild the initramfs with dracut -f if necessary. Once the issue is resolved, I reload the configuration, confirm all filesystems mount correctly, and reboot the server. In production, I always identify the root cause and document it to prevent the issue from recurring.
+
+"If a server goes into Emergency Mode after a reboot, I first check the error message on the screen to understand the problem. Then I look at the system logs using journalctl -xb. I check the /etc/fstab file for any wrong mount entries or UUIDs. Next, I verify the disks using lsblk and blkid, and test the mounts with mount -a. If the filesystem is damaged, I run fsck to repair it. I also check if the disk is full using df -h and make sure all required disks or LVM volumes are available. After fixing the issue, I reboot the server and confirm that it starts normally. Finally, I note the root cause so the same problem doesn't happen again.
+
+system is hanging at the grub stage.how do you troubleshoot?
+
+"If the system hangs at the GRUB stage, I first identify whether it's stopping at the GRUB menu, a GRUB> prompt, or grub rescue>. I verify that the boot disk is detected by the BIOS/UEFI and check whether an older kernel can boot. If GRUB is corrupted, I use the GRUB prompt or rescue mode to locate the boot partition, load the normal module, and boot the system. If that isn't possible, I boot from a Linux rescue ISO, chroot into the installed system, reinstall GRUB, regenerate the GRUB configuration, verify the kernel and initramfs, and reboot. Finally, I determine the root cause—such as a failed update, filesystem corruption, or disk issue—to prevent the problem from recurring.
+
+"If the system hangs at the GRUB stage, I first check where it is stuck—at the GRUB menu or the grub>/grub rescue> prompt. I make sure the boot disk is detected in the BIOS/UEFI. If there are multiple kernels, I try booting with an older kernel. If GRUB is damaged, I boot the server using a Linux rescue ISO, reinstall GRUB, rebuild the GRUB configuration, and reboot the system. After the server starts successfully, I check what caused the problem, such as a failed update or disk issue, to prevent it from happening again."
+
+server is booting into kernel panic.what could be the reason?
+
+A kernel panic is a fatal error where the Linux kernel cannot continue running. The most common causes are a corrupted initramfs, an inaccessible root filesystem, filesystem corruption, a failed kernel update, incorrect GRUB parameters, missing storage drivers, inactive LVM volumes, or hardware failures. My first step is to read the exact kernel panic message, as it often points to the failing component. Then I verify the bootloader, check the kernel and initramfs in /boot, validate the root filesystem and /etc/fstab, run fsck if necessary, activate LVM if the root volume is on LVM, and rebuild the initramfs with dracut -f if needed. If a recent kernel update caused the issue, I boot using the previous kernel and investigate the failed update before returning the server to production.
+
+"Kernel panic means the kernel cannot continue booting because of a critical error. Common causes are a corrupted kernel, damaged filesystem, wrong GRUB settings, failed kernel update, missing drivers, or hardware problems. I check the error message, verify GRUB, the kernel, and the filesystem, repair any issues, and if needed, boot with the previous kernel. After fixing the problem, I reboot and confirm the server is working properly."
+
+server become very slow after reboot.how will you analyze it?
+
+"When a server becomes slow after reboot, I first identify the bottleneck—CPU, memory, disk, or network—using top, free -m, vmstat, and iostat. Then I correlate that with boot logs using journalctl -b and service status checks. In production, I focus on recent changes such as patching, kernel upgrades, RAID rebuilds, or application recovery tasks. Once I identify the root cause, I either remediate it or coordinate with the relevant team while continuously monitoring performance.
+
+"If a server becomes slow after a reboot, I first check whether the problem is with CPU, memory, disk, or network usage. I use commands like top, free -m, vmstat, and iostat to find the bottleneck. Then I check the boot logs with journalctl -b and verify that all important services have started correctly. I also check if there were any recent changes, such as a kernel update, patching, or application changes. After finding the root cause, I fix the issue or work with the relevant team if needed. Finally, I monitor the server to make sure it is performing normally."
+
+
+production server is not comming online after patching.what check will you perform?
+
+"If a production server does not come online after patching, I first access the console to determine where the boot process is failing. I check whether the issue is at the BIOS, GRUB, kernel, or Emergency Mode stage. I review the console error messages, verify the bootloader and kernel, inspect /etc/fstab, validate filesystems with lsblk, blkid, and mount -a, and review journalctl -xb for boot errors. If needed, I repair the filesystem with fsck, rebuild the initramfs using dracut, or boot with the previous kernel. After the operating system is restored, I verify critical services, network connectivity, and application health. Finally, I perform a root cause analysis and document the issue to prevent it from happening again.
+
+"First, I check where the server is failing during boot. Then I review the error messages, check journalctl -xb, verify /etc/fstab and the filesystems, and repair any filesystem issues if needed. If the problem is caused by the new kernel, I boot with the previous kernel. After the server starts, I verify the services, network, and applications, and then identify the root cause."
+
+disk usage is 100% even after deleting large file.how do you identify the process holding them?
+
+"If disk usage remains at 100% after deleting a large file, I first compare df -h and du output. If df shows much higher usage than du, I suspect deleted files are still open by running processes. I use lsof | grep deleted to identify the process and confirm it with ps. In production, I prefer to gracefully restart the affected service so it closes the file descriptor and releases the disk space. Afterward, I verify that the disk space has been reclaimed with df -h. This is a common issue with long-running applications like Java, databases, or web servers.
+
+"I compare df -h and du. If df shows more usage, I check for deleted files that are still open using lsof | grep deleted. Then I restart the affected service to release the file and verify the free disk space with df -h."
+
+
+
+Install Terraform
+Learn HCL syntax
+Understand Providers
+Learn Resources
+Learn Variables
+	
+What is a Variable?
+Definition (Interview Answer)
+
+A Variable is a named value used to accept input in a Terraform configuration.Instead of hardcoding values like the namespace, image, or replica count, you define variables so those values can be changed without modifying the main configuration.
+
+Simple Definition:
+
+A Variable is an input parameter that allows you to pass values into a Terraform configuration.           
+
+Learn Outputs
+
+Learn State
+
+Terraform State is a file that stores information about the infrastructure managed by Terraform. It records all resources created by Terraform and their current state, allowing Terraform to compare the desired infrastructure with the existing infrastructure.
+
+Simple Definition
+
+Terraform State is a file that keeps track of all infrastructure resources created and managed by Terraform.
+
+Learn Modules
+
+A module is a reusable collection of Terraform resources that groups related infrastructure components together. It helps organize and reuse Terraform code.
+
+Learn Remote State
+
+Remote State stores the Terraform state file in a central location so that multiple users can safely manage the same infrastructure.
+
+Integrate Terraform with AWS, Azure, or OpenShift/Kubernetes
+
+
+Data Sources ← Next
+
+A Data Source is used to retrieve information about existing infrastructure that Terraform does not create in the current configuration.
+
+Functions
+
+A Function is a built-in operation in Terraform that accepts one or more input values (arguments), performs an operation, and returns a result.
+
+Simple Definition
+
+A Terraform Function takes an input, processes it, and returns an output.
+
+Meta-Arguments (count, for_each, depends_on, lifecycle)
+Provisioners
+Workspaces
+Remote State
+string interpolation
+conditional expression
+
+
+ 
+
+
+
+wget	                                                 curl
+Mainly used to download files from the internet.	Used to transfer data to and from servers.
+
+IP Address: A unique address that identifies a device on a network.
+Subnet Mask: Identifies the network and host portions of an IP address.
+Default Gateway: The device that sends traffic outside the local network.
+DNS: Translates domain names into IP addresses.
+MAC Address: A unique hardware address of a network interface.
+TCP: Reliable protocol that ensures data is delivered correctly.
+UDP: Faster protocol that does not guarantee delivery.
+Port: A communication endpoint used by network services.
+Bandwidth: The maximum data transfer capacity of a network.
+Latency: The delay in data transmission.
+DHCP: Automatically provides IP configuration to devices.
+Firewall: Filters and controls network traffic.
+Router: Connects different networks.
+Switch: Connects devices within the same network.
+
+1. Cluster & Nodes
+Definition
+
+A Kubernetes Cluster is a collection of machines that run containerized applications.
+
+A cluster contains:
+
+Control Plane (Master Node) – Manages the cluster.
+Worker Nodes – Run the application containers.
+Example
+
+Suppose you deploy an e-commerce application.
+
+1 Control Plane
+3 Worker Nodes
+
+Pods.
+
+YAML.
+
+apiVersion: v1
+kind: Pod
+metadata:
+  name: nginx-pod
+spec:
+  containers:
+  - name: nginx
+    image: nginx
+
+A Pod is the smallest unit in Kubernetes that runs one or more containers sharing the same network and storage.
+
+
+3. Deployment & Controllers
+
+Deployment manages Pods using ReplicaSets. It ensures the required number of Pods are always running and supports rolling updates and rollback.
+
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: web
+spec:
+  replicas: 3
+  
+  
+  4. Service
+  
+  A Service exposes Pods through a stable IP address and load-balances traffic among them.
+  
+  kind: Service
+spec:
+  type: ClusterIP
+  
+  5. Ingress
+  
+  Ingress manages external HTTP/HTTPS traffic and routes requests to the appropriate Kubernetes Services.
+  
+  internet
+    │
+Ingress
+ ├── /app1 → Service1
+ └── /app2 → Service2
+ 
+ 
+ 6. Namespaces
+ 
+ 
+ Namespaces isolate resources inside a Kubernetes cluster, allowing multiple environments to coexist.
+ 
+ 7. ConfigMaps & Secrets
+ 
+ ConfigMaps store non-sensitive configuration, while Secrets securely store sensitive information such as passwords and API keys.
+ 
+ 
+ 8. Storage (PV & PVC)
+ 
+ 
+ PV is the actual storage resource, while PVC is the application's request for storage. Kubernetes binds the PVC to a suitable PV.
+ 
+ Persistent Volume (PV)
+
+Storage created by the administrator.
+
+Persistent Volume Claim (PVC)
+
+Request made by an application for storage.
+
+9. Networking
+
+Definition
+
+Every Pod gets:
+
+Unique IP
+Can communicate with other Pods
+
+Networking includes:
+
+Services
+DNS
+Network Policies
+Ingress
+
+
+Kubernetes networking allows Pods to communicate using unique IP addresses, while Services and Ingress provide stable and external access.
+
+10. Resource Management
+
+resources:
+  requests:
+    cpu: "200m"
+    memory: "256Mi"
+  limits:
+    cpu: "500m"
+    memory: "512Mi"
+    
+    Resource requests reserve CPU and memory for a Pod, while limits cap the maximum resources it can use.
+    
+    
+    11. Health Checks
+    
+    
+    Liveness probes restart unhealthy containers, readiness probes determine whether a Pod can receive traffic, and startup probes allow slow-starting applications to initialize safely.
+    
+    
+    12. RBAC
+    
+    Definition
+
+RBAC (Role-Based Access Control) controls who can perform which actions in Kubernetes.
+
+Components:
+
+Role
+ClusterRole
+RoleBinding
+ClusterRoleBinding
+
+RBAC provides authorization in Kubernetes by assigning permissions to users or service accounts through Roles and RoleBindings.
+ 
+ 
+ 
+ 
+ 13. Rolling Update
+ 
+ A rolling update replaces Pods gradually with new versions, ensuring the application remains available during deployment. If needed, Kubernetes supports rolling back to the previous version.
+ 
+ kubectl set image deployment/web nginx=nginx:1.25
+ 
+ kubectl rollout undo deployment/web
+ 
+ 
+ 
+ What is Kubernetes?
+What is the difference between a Pod and a Container?
+
+A container is the actual application runtime, whereas a Pod is the smallest deployable object in Kubernetes that contains one or more containers. Kubernetes manages Pods, not individual containers. A Pod provides shared networking and storage for the containers running inside it.
+
+What is the difference between a Deployment and a ReplicaSet?
+
+A ReplicaSet ensures that a specified number of Pod replicas are running at all times, while a Deployment is a higher-level object that manages ReplicaSets and provides features such as rolling updates, rollbacks, and version control. In production, we typically use Deployments rather than creating ReplicaSets directly.
+
+Why do we need a Service?
+
+We need a Service in Kubernetes because Pod IP addresses are temporary and can change when Pods are recreated. A Service provides a stable IP address, DNS name, and load balancing, allowing applications to communicate reliably with Pods.
+
+
+What are the different Service types?
+
+Kubernetes provides four Service types: ClusterIP, NodePort, LoadBalancer, and ExternalName. ClusterIP is used for internal communication, NodePort exposes services through worker node ports, LoadBalancer provides external access using a cloud load balancer, and ExternalName maps a service to an external DNS name.
+
+What is the difference between Ingress and LoadBalancer?
+
+LoadBalancer exposes a Kubernetes service directly using an external IP, whereas Ingress provides HTTP/HTTPS routing for multiple services through a single entry point and domain.
+
+What is the difference between ConfigMap and Secret?
+
+ConfigMap is used to store non-sensitive application configuration, whereas Secret is used to store sensitive information such as passwords, API keys, and certificates.
+
+What is the difference between PV and PVC?
+
+Persistent Volume (PV) is the actual storage resource available in the Kubernetes cluster, while Persistent Volume Claim (PVC) is a request for storage made by a Pod. PVC consumes a PV and provides persistent storage to applications.
+
+What is a Namespace?
+
+A Namespace is a logical partition within a Kubernetes cluster that helps organize and isolate resources.
+
+What are liveness, readiness, and startup probes?
+What is RBAC?
+
+RBAC (Role-Based Access Control) is a security mechanism used to control who can access what resources in a Kubernetes cluster.
+
+What is a rolling update and how do you roll back a deployment?
+
+A Rolling Update is a Kubernetes deployment strategy that updates an application gradually, replacing old Pods with new Pods one by one (or in batches) without downtime.
+
+What are resource requests and limits?
+
+Kubernetes uses Requests and Limits to control how much CPU and Memory a container can use.
+
+
+How does Kubernetes perform self-healing?
+
+Self-healing means Kubernetes automatically detects failures and restores the desired state of applications without manual intervention.
+
+
+
+How do you scale a Deployment? (kubectl scale deployment <name> --replicas=<count>)
+
